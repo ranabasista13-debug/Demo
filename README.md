@@ -1,2 +1,3 @@
 # Demo
-This is my first GitHub repo.
+This is my first GitHub Reopsitory.
+Author - Bashista Rana.
